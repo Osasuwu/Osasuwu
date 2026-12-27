@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "functions": {
+    "api/*.py": { "includeFiles": "lib/**", "maxDuration": 10 }
+  },
+  "rewrites": [
+    { "source": "/hero.svg", "destination": "/api/hero" },
+    { "source": "/journal.svg", "destination": "/api/journal" },
+    { "source": "/now.svg", "destination": "/api/now" },
+    { "source": "/now/open", "destination": "/api/now_open" }
+  ]
+}

@@ -1,0 +1,6 @@
+.preview
+variants
+DESIGN.md
+node_modules
+.env*
+.vercel
